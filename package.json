@@ -1,0 +1,16 @@
+{
+  "name": "bacent",
+  "version": "1.0.0",
+  "description": "full backent with chai or code",
+  "keywords": [
+    "backent",
+    "javascript"
+  ],
+  "license": "ISC",
+  "author": "Satish Kumar",
+  "type": "models",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
