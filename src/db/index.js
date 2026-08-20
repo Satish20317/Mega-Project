@@ -7,7 +7,7 @@ dotenv.config();
 const connectDB = async () => {
   try {
     await mongoose.connect(process.env.MONGODB_URI, {
-      dbName: DB_NAME, // optional: agar tum DB_NAME constant use karna chahte ho
+      dbName: DB_NAME, 
     });
     console.log("✅ MongoDB connected successfully");
   } catch (err) {

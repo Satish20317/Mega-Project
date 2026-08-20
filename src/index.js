@@ -12,6 +12,14 @@ import { config } from "dotenv"
 
 
 connectDB()
+.then(() => {
+    app.lissten(process.env.PORT || 8000 , () => {
+        console.log(`Server is running at port : ${process.env.PORT}`)
+    })
+})
+.catch((err) => {
+    console.log("Mongodb connection failed !!! ",err)
+})
 
 
 
